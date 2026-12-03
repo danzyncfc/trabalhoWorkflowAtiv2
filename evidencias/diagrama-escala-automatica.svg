@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="148" viewBox="0 0 940 148" role="img" aria-labelledby="title description">
+  <title id="title">Ciclo do teste de escala automática</title>
+  <desc id="description">O teste começa com um worker, dispara cinco execuções, aumenta a capacidade até cinco workers e volta a um após as tarefas terminarem.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#526278"/>
+    </marker>
+  </defs>
+  <rect width="940" height="148" rx="12" fill="#fff"/>
+  <g stroke="#526278" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M210 74h26"/>
+    <path d="M446 74h26"/>
+    <path d="M682 74h26"/>
+  </g>
+  <g stroke="#b6c5d7" fill="#f1f5fa">
+    <rect x="8" y="24" width="202" height="100" rx="8"/>
+    <rect x="244" y="24" width="202" height="100" rx="8"/>
+    <rect x="480" y="24" width="202" height="100" rx="8"/>
+    <rect x="716" y="24" width="216" height="100" rx="8"/>
+  </g>
+  <g fill="#182a40" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">
+    <text x="109" y="55">Capacidade inicial</text>
+    <text x="345" y="55">Pico de carga</text>
+    <text x="581" y="55">Aumento de capacidade</text>
+    <text x="824" y="55">Retorno a um worker</text>
+  </g>
+  <g fill="#3d4e64" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+    <text x="109" y="82">1 worker online</text>
+    <text x="345" y="82">5 execuções sobrepostas</text>
+    <text x="345" y="102">15 tarefas</text>
+    <text x="581" y="82">Até 5 workers</text>
+    <text x="581" y="102">conforme a demanda</text>
+    <text x="824" y="82">Tarefas concluídas</text>
+    <text x="824" y="102">e 15 s sem trabalho</text>
+  </g>
+</svg>
